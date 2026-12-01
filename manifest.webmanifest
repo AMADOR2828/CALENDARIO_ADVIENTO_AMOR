@@ -1,0 +1,19 @@
+{
+  "name": "Un pequeño mundo navideño · Para mi amor",
+  "short_name": "Para mi amor",
+  "description": "Un calendario de Adviento de 24 puertas preparado con amor.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7efdf",
+  "theme_color": "#102f25",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
